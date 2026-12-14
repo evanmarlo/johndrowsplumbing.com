@@ -254,6 +254,10 @@ main { flex: 1; }
 .cta-band p { color: var(--muted); margin: 0 auto 26px; max-width: 34em; }
 .cta-band .actions { justify-content: center; }
 
+/* Keep buttons spaced from a heading when there's no paragraph between them. */
+.hero h1 + .actions { margin-top: 32px; }
+.cta-band h2 + .actions { margin-top: 24px; }
+
 /* ---------- Work gallery ---------- */
 
 .work-card { overflow: hidden; }
