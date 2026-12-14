@@ -204,6 +204,8 @@ main { flex: 1; }
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
+/* Four cards across on desktop, 2 or 1 on smaller screens. */
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 
 .card { padding: 26px; }
 .card h3 { margin: 0 0 8px; font-size: 1.2rem; }
@@ -296,6 +298,7 @@ main { flex: 1; }
 .contact-aside h2 { margin: 0 0 10px; font-size: 1.25rem; }
 .contact-aside p { color: var(--muted); margin: 0 0 14px; }
 .contact-aside p:last-child { margin-bottom: 0; }
+.contact-aside p + h2 { margin-top: 24px; }
 
 .contact-form { padding: 28px; display: grid; gap: 18px; }
 .contact-form .row { display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }

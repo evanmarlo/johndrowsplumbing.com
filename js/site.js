@@ -26,7 +26,7 @@ if (form) {
       if (res.ok && data.success) {
         form.reset();
         status.className = 'status ok';
-        status.textContent = "Thanks! Your message was sent. We'll be in touch soon.";
+        status.textContent = "Thanks! Your message was sent. I'll get back to you soon.";
       } else {
         throw new Error(data.message || 'Request failed');
       }
